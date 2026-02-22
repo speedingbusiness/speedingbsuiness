@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop - Speeding Business</title>
+    <script>
+        const savedTheme = localStorage.getItem('theme') || 'cny';
+        if (savedTheme === 'default') {
+            document.documentElement.setAttribute('data-theme', 'default');
+        }
+    </script>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo">Speeding Business</div>
+        <nav class="nav-links">
+            <a href="../home/index.html">Home</a>
+            <a href="shop.html" class="active">Shop</a>
+        </nav>
+        <div class="nav-actions">
+            <div class="nav-item cart-icon-container" id="cart-icon">
+                <i class="fa-solid fa-cart-shopping"></i>
+                <span class="cart-count">0</span>
+                <div class="cart-tooltip" id="cart-hover-total">Total: $0.00</div>
+            </div>
+        </div>
+    </header>
+
+    <main class="shop-main">
+        <aside class="shop-sidebar">
+            <h3>Categories</h3>
+            <ul id="category-list" class="category-list">
+                <!-- Categories injected here -->
+                <li><button class="category-btn active" data-category="all">All Products</button></li>
+            </ul>
+        </aside>
+
+        <section class="shop-content">
+            <div class="section-header minimal">
+                <h2>Our Collection</h2>
+            </div>
+            <div class="product-grid" id="product-grid">
+                <!-- Products will be injected here via JS -->
+            </div>
+        </section>
+    </main>
+
+    <div class="cart-overlay" id="cart-overlay">
+        <div class="cart-modal">
+            <div class="cart-header">
+                <h3>Your Cart</h3>
+                <button class="close-btn" id="close-cart"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <div class="cart-items" id="cart-items">
+                <!-- Cart items will be injected here via JS -->
+            </div>
+            <div class="cart-footer">
+                <div class="cart-total">
+                    <span>Total:</span>
+                    <span id="total-price">$0.00</span>
+                </div>
+                <button class="checkout-btn">Proceed to Checkout</button>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">Speeding Business</div>
+            <p>&copy; 2026 Speeding Business. All rights reserved.</p>
+            <p><a href="../oehguewhgdjbguhsepugh/admin.html" style="color:var(--text-color); opacity:0.5; text-decoration:none; font-size:0.8rem;">Admin Login</a></p>
+            <div class="social-links">
+                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-facebook"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Headless CMS Setup & Main JS -->
+    <script src="db.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>

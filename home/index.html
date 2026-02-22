@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Speeding Business - Premium Electronics</title>
+    <!-- Read theme before render to avoid flash -->
+    <script>
+        const savedTheme = localStorage.getItem('theme') || 'cny';
+        if (savedTheme === 'default') {
+            document.documentElement.setAttribute('data-theme', 'default');
+        }
+    </script>
+    <meta
+      name="description"
+      content="Speeding Business offers the best premium electronics with a seamless shopping experience."
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="logo">Speeding Business</div>
+      <nav class="nav-links">
+        <a href="index.html" class="active">Home</a>
+        <a href="../shop/shop.html">Shop</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="home" class="hero">
+        <div class="hero-content">
+          <h1>Prosperity in Motion.</h1>
+          <p>
+            Welcome to Speeding Business. Elevate your year with our premium collection of innovative electronics.
+          </p>
+          <a href="#shop" class="cta-btn">Explore Collection</a>
+        </div>
+      </section>
+
+      <section id="shop" class="products-section">
+        <div class="section-header">
+            <h1>Speeding Business</h1>
+            <p>Your one stop destination for everything Speed</p>
+            <a href="../shop/shop.html" class="cta-btn">Shop Now</a>
+        </div>
+        <div class="product-grid" id="product-grid">
+          <!-- Products will be injected here via JS -->
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 Speeding Business. All rights reserved.</p>
+        <p><a href="../oehguewhgdjbguhsepugh/admin.html" style="color:var(--text-color); opacity:0.5; text-decoration:none; font-size:0.8rem;">Admin Login</a></p>
+    </footer>
+
+    <script src="db.js"></script>
+    <script src="main.js"></script>
+  </body>
+</html>
